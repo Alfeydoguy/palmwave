@@ -4,7 +4,7 @@ A Mac app that lets you control the computer with one hand, through the webcam.
 
 I decide what to build, how it should work, and when it is right. AI coding agents write most of the code under my direction.
 
-**Status:** built in December 2026, still being tuned.
+**Status:** finished in December 2026.
 
 ## What your hand does
 
